@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "c5803d55c614258410d328f4",
+  "owner": "tkrqemkkn",
+  "repo": "page-55528ea2a596d82926061a30",
+  "title": "百草园(NSFWCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "55528ea2a596d82926061a30",
+      "a": "百草园(NSFWCloud)",
+      "b": "Clash Mi客户端快速下载",
+      "entity": "百草园(NSFWCloud)",
+      "brand": "百草园(NSFWCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d42c21c93ec7f7f65fa38a9051b90565fc212a35db7ea95e8a0ba4e374eb70be",
+      "content": {
+        "primary_entity": "百草园(NSFWCloud)",
+        "keyword1": "百草园(NSFWCloud)",
+        "keyword2": "Clash Mi客户端快速下载",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择 Clash Mi 或兼容客户端，订阅配置后即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "挑选适合的套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连接百草园",
+          "AI_DESCRIPTION": "，面向需要海外网络加速的用户，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并配备 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，含 VIP 专属高带宽节点。按年付可享更低月均价格，客户端可按设备选择 Clash Mi 等兼容工具导入订阅使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路等级三个维度，快速判断适合的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 与 3 台设备，适合轻度浏览与基础流媒体；旗舰版每月 300GB 与 5 台设备，满足多设备日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 专属高带宽节点，可按延迟与带宽需求逐级选择。",
+          "AI_FEATURE_TEXT_3": "三档套餐均支持按年付，年付价格分别为 ¥150/年、¥350/年与 ¥850/年，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "线路等级",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "选择套餐、查看适配要求、依客户端文档导入订阅，三步完成配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "百草园(NSFWCloud)提供基础版、旗舰版与团队版三档海外加速订阅，覆盖每月 100GB 至 1000GB 流量与 3 至 20 台设备。用户可按设备选择 Clash Mi 等兼容客户端，导入订阅后配置使用。",
+          "AI_HERO_SUBTITLE": "三档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，含 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，支持 20 台设备",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流量与专线加速，团队版面向多设备与高带宽场景。年付价格分别为 ¥150/年、¥350/年与 ¥850/年。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与同时在线设备数，在基础版、旗舰版和团队版中选定一档订阅。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与客户端类型，准备导入订阅。",
+          "AI_STEP_TEXT_3": "依照所选客户端文档，将订阅地址导入 Clash Mi 等兼容客户端并完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "百草园海外加速订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的套餐？",
+          "AI_FAQ_ANSWER_1": "基础版适合3台设备以内、流量需求不高的用户；旗舰版适合需要流媒体解锁和游戏加速的5台设备用户；团队版适合20台设备以内的小型团队。",
+          "AI_FAQ_QUESTION_2": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_2": "年付方案价格更优惠，基础版年付150元，旗舰版年付350元，团队版年付850元，功能权益与月付一致，仅计费周期不同。",
+          "AI_FAQ_QUESTION_3": "支持哪些设备同时在线？",
+          "AI_FAQ_ANSWER_3": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备同时在线。超出数量可能导致连接受限。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "购买后获取订阅链接，在所选客户端的订阅管理功能中粘贴链接并更新，即可完成导入。具体步骤可参考对应客户端的使用文档。",
+          "AI_FAQ_QUESTION_5": "流量用完后怎么办？",
+          "AI_FAQ_ANSWER_5": "当月流量用尽后，可等待下月重置，或升级至更高档套餐以获取更多流量。团队版提供1000GB月流量，适合重度使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "1095c447fba9ef33b45f3382a3e61ee10b74f272f2070b8ba84e2db3cc6e4287",
+    "sitemap.xml": "3c3c72c4a1b20395b27077321e2580534ef83866924c2e0a0e7deb5cca458ea3",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "ef7b952b25d94352ff7bbca5fc3eacaa61aa10a605e130d0ddf5a756711419ab"
+}
